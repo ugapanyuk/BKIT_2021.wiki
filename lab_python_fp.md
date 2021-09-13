@@ -220,7 +220,7 @@ with cm_timer_1():
 
 - В предыдущих задачах были написаны все требуемые инструменты для работы с данными. Применим их на реальном примере. 
 
-- В файле [data_light.json](https://github.com/ugapanyuk/BKIT_2021/tree/master/labs/lab3/data/data_light.json) содержится фрагмент списка вакансий.
+- В файле [data_light.json](https://github.com/ugapanyuk/BKIT_2021/blob/main/notebooks/fp/files/data_light.json) содержится фрагмент списка вакансий.
 
 - Структура данных представляет собой список словарей с множеством полей: название работы, место, уровень зарплаты и т.д.
 
